@@ -1,0 +1,30 @@
+[
+  {
+    "name": "academic-search",
+    "description": "学术论文搜索：通过 Semantic Scholar / arXiv 搜索论文、获取论文详情、引用关系和推荐",
+    "category": "科研",
+    "recommended": false,
+    "repo": "https://github.com/fightheyyy/xiaoba-skill-academic-search"
+  },
+  {
+    "name": "hang-to-la-rating",
+    "description": "从夯到拉评价：用中文互联网流行的夯→拉光谱，对任意事物进行多维度锐评排序",
+    "category": "工具",
+    "recommended": false,
+    "repo": "https://github.com/fightheyyy/HangToLa-Skill"
+  },
+  {
+    "name": "remember",
+    "description": "记住用户的个性化偏好并持久化",
+    "category": "核心",
+    "recommended": false,
+    "repo": "https://github.com/fightheyyy/xiaoba-skill-remember"
+  },
+  {
+    "name": "officecli",
+    "description": "创建和编辑 Office 文档：Word (.docx)、Excel (.xlsx)、PPT (.pptx)，无需安装 Office，对话即可完成文档操作",
+    "category": "工具",
+    "recommended": false,
+    "repo": "https://github.com/fightheyyy/xiaoba-skill-officeCLI"
+  }
+]
